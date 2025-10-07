@@ -4,7 +4,7 @@ import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable"; // ✅ correct import
 import "./App.css";
 
-const API_KEY = "AIzaSyDykTtPcnGg-FRH1eXrzidHjH-smrCXehs"; // 🔑 Replace with your Gemini API key
+const API_KEY = "AIzaSyCGD2drpPxjmro9ZpOW8veYzcYPASHqXEo"; // 🔑 Replace with your Gemini API key
 
 export default function App() {
   const [word, setWord] = useState("");
